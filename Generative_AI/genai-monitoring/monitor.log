@@ -1,0 +1,2 @@
+2026-12-01 15:32:29,798 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 15:32:30,055 INFO operation=upsert_llm_log latency_ms=249.30 attempt=1 status=SUCCESS
